@@ -1132,12 +1132,18 @@ NOTE: *"en" glyphs are omitted from the glyph column since they're everywhere he
 |       | merogogun     | landlord                                                                           | person + owning land         |
 |       | meja-hatheman | comedian                                                                           | person + joking              |
 |       | metashu       | passenger, rider                                                                   | person + riding              |
+### Nations
+| glyph | sound      | meaning                                                                                                  | combo             |
+| ----- | ---------- | -------------------------------------------------------------------------------------------------------- | ----------------- |
+|       | sennun     | Sennun (the name of the truth-seeking people who write using their sacred logically arranged logographs) | writing + logic   |
+|       | bomesennun | Sennunese people                                                                                         | group + Sennun    |
+|       | hojasennun | the Sennunese language                                                                                   | language + Sennun |
 ### Unclarity
 
 | glyph | sound          | meaning              | combo                         |
 | ----- | -------------- | -------------------- | ----------------------------- |
 |       | shikon         | what                 | what + thing                  |
-|       | konshi        | something            | thing + what                  |
+|       | konshi         | something            | thing + what                  |
 |       | shime          | who                  | what + person                 |
 |       | meshi          | someone              | person + what                 |
 |       | shithaahya(un) | why, for what reason | what + intention + [context]  |
@@ -1234,8 +1240,6 @@ NOTE: *"en" glyphs are omitted from the glyph column since they're everywhere he
 
 | glyph | sound          | meaning                                                                                                                                                                                | combo                                                                          |
 | ----- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-|       | hojasenfi      | the Senfian language                                                                                                                                                                   | language + senfi                                                               |
-|       | senfi          | Senfian, (logographs with a 1:1 relation to sounds)                                                                                                                                    | writing + (vibe/sound)                                                         |
 |       | hinja          | morpheme (smallest unit of meaning)                                                                                                                                                    | unit + word                                                                    |
 |       | kijabo         | sub-word                                                                                                                                                                               | part + compound word                                                           |
 |       | jabo           | compound word                                                                                                                                                                          | word + grouped                                                                 |
