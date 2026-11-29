@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/radical-list-a-z/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/radical-list-a-z/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 > [!info] Comprehensive list of radicals sorted alphabetically.

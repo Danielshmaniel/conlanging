@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/grammar-and-syntax/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/grammar-and-syntax/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 ## Word order

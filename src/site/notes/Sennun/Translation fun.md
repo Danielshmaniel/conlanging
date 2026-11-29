@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/translation-fun/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/translation-fun/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 ### What's this note?

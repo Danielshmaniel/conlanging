@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/vocab-phrases/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/vocab-phrases/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 ## Greetings & Salutations

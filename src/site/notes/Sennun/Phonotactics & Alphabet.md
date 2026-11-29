@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/phonotactics-and-alphabet/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/phonotactics-and-alphabet/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 ## Sound/Loanword Alphabet

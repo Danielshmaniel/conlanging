@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/vocab-compounds/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/vocab-compounds/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 ## Concrete

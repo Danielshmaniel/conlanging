@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/radical-list-tagged/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/radical-list-tagged/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 > [!info] Comprehensive list of radicals grouped by category.

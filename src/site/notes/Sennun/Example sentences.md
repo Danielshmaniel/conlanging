@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/example-sentences/","dg-note-properties":{"tags":null}}
+{"dg-publish":true,"permalink":"/sennun/example-sentences/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"]}}
 ---
 
 > [!example] I eat the fish

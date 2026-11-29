@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/sennun/vocab-atomic-radicals/","dg-note-properties":{"tags":null,"feature":"Sennun/Excalidraw/Cognition/nun.dark.svg"}}
+{"dg-publish":true,"permalink":"/sennun/vocab-atomic-radicals/","tags":["Sennun"],"dg-note-properties":{"tags":["Sennun"],"feature":"Sennun/Excalidraw/Cognition/nun.dark.svg"}}
 ---
 
 ## Concrete
