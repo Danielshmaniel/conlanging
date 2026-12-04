@@ -6,11 +6,11 @@
 ### Function
 - 「...~」*verb marker*
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Actions/een\|een]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Actions/een\|een]]***
 ### Etymology
 #### Glyph
 - pictograph of a person taking a step while running -> action.
-- not to be confused with the kanji 方
+- not to be confused with the hiragana ち
 - Related to [[Sennun/Glossary/Actions/ta\|Sennun/Glossary/Actions/ta]]
 #### Sound
 - *a priori:* en=process

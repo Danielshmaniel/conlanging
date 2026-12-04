@@ -8,7 +8,7 @@
 ### Antonym
 - [[Sennun/Glossary/Grammar/than\|Sennun/Glossary/Grammar/than]]
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Space/thiin\|thiin]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Space/thiin\|thiin]]***
 ### Etymology
 #### Glyph
 - compare to [[Sennun/Glossary/Grammar/than\|Sennun/Glossary/Grammar/than]], following the analogy by making the "origin point" the crossbow firing said arrow.

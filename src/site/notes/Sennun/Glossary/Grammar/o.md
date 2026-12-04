@@ -6,7 +6,7 @@
 ### Function
 「... ~ ...」*conjunction of addition:* and
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Quantity/oo\|oo]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Quantity/oo\|oo]]***
 ### Etymology
 #### Glyph
 an ideograph of two things connected to each other and a line perpendicular to it, like the vertical line of [[Sennun/Glossary/Grammar/e\|Sennun/Glossary/Grammar/e]]

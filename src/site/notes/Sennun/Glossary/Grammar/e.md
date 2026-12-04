@@ -6,7 +6,7 @@
 ### Function
 「... ~ ...」*conjunction of alternatives:* or
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/ee\|Sennun/Glossary/Concepts/ee]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Concepts/ee\|Sennun/Glossary/Concepts/ee]]***
 ### Etymology
 #### Glyph
 - an ideograph of a fork in the path, both ways leading to their own "thing".

@@ -8,7 +8,7 @@
 ### Antonym
 - [[Sennun/Glossary/Grammar/thin\|Sennun/Glossary/Grammar/thin]]
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Space/thaan\|thaan]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Space/thaan\|thaan]]***
 ### Etymology
 #### Glyph
 - 至, an arrow hitting something

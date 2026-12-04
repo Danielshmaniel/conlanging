@@ -6,7 +6,7 @@
 ### Function
 - 「...~」*past participle adjective; passive verb marker; qualifier of received action*
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Actions/aa\|aa]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|tse]] glyph yields **[[Sennun/Glossary/Actions/aa\|aa]]***
 ### Etymology
 #### Glyph
 - person receiving something, such as literally an arrow to the head. (Not to be somehow confused with 攴)

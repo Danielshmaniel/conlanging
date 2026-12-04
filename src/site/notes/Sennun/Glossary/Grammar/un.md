@@ -6,7 +6,7 @@
 ### Function
 「... ~」*clause marker of context/adverbial:* as for, in terms of / if, supposing that, in the case that
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/uun\|uun]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Concepts/uun\|uun]]***
 ### Etymology
 #### Glyph
 - ideograph of a hand (whose arm is coming from the left) placing an object on a surface -> "putting something on the table" -> supposing (compare with [[Sennun/Glossary/Grammar/dun\|Sennun/Glossary/Grammar/dun]], which is an object already placed on the ground)

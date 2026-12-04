@@ -6,7 +6,7 @@
 ### Function
 - 「...~ 」*adjective marker:* -like, -y, -ful
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/aan\|aan]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/aan\|aan]]***
 ### Etymology
 #### Glyph
 - ideograph of a thing with a label attached to it -> labelling -> describing.

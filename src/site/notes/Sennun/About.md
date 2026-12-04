@@ -65,7 +65,7 @@ This may disappoint my fellow conlang nerds but for the time being the language 
 - Wordbuilding is not a concern for now
 	- Etymologies can come from both primitive knowledge and modern scientific knowledge
 - This may come across as lazy but sometimes when a word which is strictly grammatical carries a significant semantic space in its glyph, meaning, and/or sound, for example: 
-	- `o` ("and"), the "tse" glyph (refer to [[Sennun/Vocab - Atomic Radicals#Grammar\|Grammar section]]) is used to convert such a word to a noun by lengthening its vowel -> `oo`, meaning "addition".
+	- `o` ("and"), the "hinsenlenja" glyph (refer to [[Sennun/Vocab - Atomic Radicals#Grammar\|Grammar section]]) is used to convert such a word to a noun by lengthening its vowel -> `oo`, meaning "addition".
 	- `e` ("or"), likewise, -> `ee`, meaning "alternative".
 	- `shi` ("what"), likewise, -> `shii`, meaning "unknown".
 	- `dun` ("on, at"), likewise, -> `duun`, meaning "existence".

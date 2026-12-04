@@ -8,7 +8,7 @@
 ### Antonym
 - [[Sennun/Glossary/Grammar/tha\|Sennun/Glossary/Grammar/tha]]
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/thii\|thii]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Concepts/thii\|thii]]***
 ### Etymology
 #### Glyph
 - a hand grasping a ball object, ready to throw it (showing agency); causing the object to be thrown like in [[Sennun/Glossary/Grammar/tha\|Sennun/Glossary/Grammar/tha]].

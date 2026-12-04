@@ -7,7 +7,7 @@
 - 「~...」 what (in questions)
 - 「...~」some... (in statements, e.g. someone)
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Unclarity/shii\|Sennun/Glossary/Unclarity/shii]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|tse]] glyph yields **[[Sennun/Glossary/Unclarity/shii\|Sennun/Glossary/Unclarity/shii]]***
 ### Etymology
 #### Glyph
 a pictograph of a person's face covered in fog/mist/haze -> unknown figure, obstructed vision, confusion

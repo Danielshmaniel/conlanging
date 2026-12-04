@@ -8,7 +8,7 @@
 ### Antonym
 - [[Sennun/Glossary/Grammar/thi\|Sennun/Glossary/Grammar/thi]]
 ### Semanticization
-*Appending a [[Sennun/Glossary/Grammar/(tse)\|tse]] glyph yields **[[Sennun/Glossary/Concepts/thaa\|thaa]]***
+*Appending a [[Sennun/Glossary/Grammar/(HSLJ)\|Sennun/Glossary/Grammar/(HSLJ)]] glyph yields **[[Sennun/Glossary/Concepts/thaa\|thaa]]***
 ### Etymology
 #### Glyph
 - a ball object bouncing, showing the consequence of throwing something (not to be confused with [[Sennun/Glossary/Actions/pyon\|Sennun/Glossary/Actions/pyon]], literal bouncing)
