@@ -26,5 +26,6 @@
 - Based on 本 (emphasis on the roots of a tree, therefore meaning origin)
 #### Sound
 - *a priori:* g=grounded, en=process (taking root from the ground)
-- Japanese reading of 元 (gen)
+- Japanese reading of 元 (gen, start)
+- Chinese reading of 根 (gen, root)
 - "gen-" in ancient Greek, meaning "birth" (like "genesis")
